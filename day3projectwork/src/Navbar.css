@@ -1,0 +1,17 @@
+
+.navbar {
+    background-color: #0c245d;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar h2 {
+    margin: 0;
+}
+.navlinks a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}

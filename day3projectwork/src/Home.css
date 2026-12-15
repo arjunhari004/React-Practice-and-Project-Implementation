@@ -1,0 +1,12 @@
+#home{
+    background-color: rgb(177, 226, 226);
+    justify-content: center;
+    text-align: center;
+    padding: 13px;
+}
+button{
+    background-color: blue;
+    padding: 13px 8px;
+    border-radius: 12px 10px;
+    color: white;
+}

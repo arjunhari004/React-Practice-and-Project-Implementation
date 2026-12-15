@@ -1,0 +1,17 @@
+
+#about {
+    background-color: #d8f0ef;
+    padding: 30px;
+    text-align: center;
+}
+#about h1 {
+    color: #444;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+#about p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 5px;
+}

@@ -1,0 +1,15 @@
+
+#services {
+    background-color: #c5e8e8;
+    padding: 20px;
+    text-align: center;
+}
+
+#services div {
+    display: inline-block;
+    background-color: white;
+    width: 30%;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 5px;
+}
