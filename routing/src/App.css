@@ -9,5 +9,12 @@
   justify-content: space-between;
   padding: 10px;
   background-color: black;
-  
+
+}
+.l{
+  color: white;
+  text-decoration: none;
+}
+.l:hover{
+  color: yellow;
 }
