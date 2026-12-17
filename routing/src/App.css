@@ -18,3 +18,10 @@
 .l:hover{
   color: yellow;
 }
+h1{
+  text-align: center;
+  padding: 14px;
+  text-transform: capitalize;
+  text-decoration-color: blueviolet;
+  font-style: italic;
+}
