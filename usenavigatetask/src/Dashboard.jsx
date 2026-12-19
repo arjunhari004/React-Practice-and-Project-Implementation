@@ -8,4 +8,4 @@ const Dashboard = () => {
     </div>
   )
 }
-export default Login
+export default Dashboard
